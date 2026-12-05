@@ -46,8 +46,8 @@
 <!-- </div> -->
 
 
-
-### 🛠️ Tech Stack
+<!-- 🛠️ -->
+###  Tech Stack
 
 <table>
   <tr>
@@ -66,7 +66,8 @@
 
 
 
-### 🔭 Currently Exploring
+<!-- 🔭 -->
+### Currently Exploring
 
 - Software Engineering
 - AI / ML
@@ -78,7 +79,8 @@
 
 
 
-### 📊 Stats
+<!-- 📊 -->
+### Stats
 
 <!-- <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=jeedp&show_icons=true&hide_rank=false&hide_title=true&include_all_commits=true&v=2&hide_border=true&border_radius=10&bg_color=FFFFFF&text_color=17181C&icon_color=D95F00&ring_color=D95F00" />
