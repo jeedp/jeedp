@@ -11,11 +11,18 @@
 <a href="https://jeedp.github.io/portfolio/"><img src="./assets/link-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;
 <a href="mailto:jedpadro@gmail.com"><img src="./assets/link-email.svg" height="40" alt="Email" /></a>
 
+</div>
+
 ### Hey there 👋
 
-I'm a Senior Computer Engineering Undergrad who likes to explore how things work under the hood through building and experimenting.
+I'm a Senior Computer Engineering Undergrad who likes to explore <br />
+how things work under the hood through building and experimenting.
 
-I'm interested in software engineering, embedded systems, AI, and data engineering, always looking for opportunities to learn and work with new technologies.
+I'm interested in software engineering, embedded systems, AI, and <br />
+data engineering, always looking for opportunities to learn and work <br />
+with new technologies.
+
+<div align="center">
 
 <img src="./assets/status-open.svg" height="34" alt="Status: open to internships" />
 
