@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Tech stack. Languages: C, C++, C#, Python, JavaScript, PHP. Frameworks and data: Laravel, Node.js, MySQL, Firebase, SQL Server. Embedded: Arduino, Raspberry Pi, ESP32. Tools: Git, GitHub, VS Code.">
 <style>.t{animation:up .6s cubic-bezier(0.16,1,0.3,1) both}.f{animation:fade .5s ease-out both}.rec{animation:rec 1.2s steps(1) infinite}@keyframes up{from{opacity:0;transform:translateY(10px)}}@keyframes fade{from{opacity:0}}@keyframes rec{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.t,.f,.rec{animation:none}}</style>
-<rect x="1" y="1" width="1198" height="468" rx="16" fill="#FBFAF7" stroke="#D9D4CB" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="468" rx="16" fill="#FBFAF7"/>
 <g class="f"><path d="M24 46V24H46 M1154 24H1176V46 M1176 424V446H1154 M46 446H24V424" fill="none" stroke="#D95F00" stroke-width="3" stroke-linecap="square"/></g>
 <circle class="rec" cx="64" cy="66" r="6" fill="#D95F00"/>
 <text x="80" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#17181C">STACK</text>
