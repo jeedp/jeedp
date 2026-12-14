@@ -18,7 +18,8 @@
   how things work under the hood through building and experimenting 
   
   I'm interested in software engineering, embedded systems, AI, and <br />
-  data engineering, always looking for new ways to apply what I learn.
+  data engineering, always looking for opportunities to learn and work <br />
+  with new technologies.
 
   &nbsp;
 
