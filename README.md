@@ -25,9 +25,9 @@ with new technologies.
 
 <div align="center">
 
-<img src="./assets/status-open.svg" height="34" alt="Status: open to internships" />
+<!-- <img src="./assets/status-open.svg" height="34" alt="Status: open to internships" /> -->
 
-<br />
+<!-- <br /> -->
 <br />
 
 <picture>
