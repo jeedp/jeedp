@@ -4,7 +4,6 @@
 <g class="f"><path d="M24 46V24H46 M1154 24H1176V46 M1176 424V446H1154 M46 446H24V424" fill="none" stroke="#D95F00" stroke-width="3" stroke-linecap="square"/></g>
 <circle class="rec" cx="64" cy="66" r="6" fill="#D95F00"/>
 <text x="80" y="71" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700" letter-spacing="3" fill="#17181C">STACK</text>
-<text x="1136" y="71" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.5" fill="#666C78">17 TOOLS · 4 GROUPS</text>
 <line x1="64" y1="94" x2="1136" y2="94" stroke="#E6E3DC" stroke-width="2"/>
 <line x1="600" y1="118" x2="600" y2="414" stroke="#E6E3DC" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
 <line x1="64" y1="274" x2="1136" y2="274" stroke="#E6E3DC" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
