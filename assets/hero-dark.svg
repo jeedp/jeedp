@@ -121,7 +121,7 @@
 <rect width="304" height="58" rx="10" fill="#0d1016" stroke="#262c38"/>
 <circle cx="14" cy="13" r="3.5" fill="#ff5f57"/><circle cx="26" cy="13" r="3.5" fill="#febc2e"/><circle cx="38" cy="13" r="3.5" fill="#28c840"/>
 <text x="14" y="43" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#d7dde8"><tspan fill="#4ade80">$</tspan> git push --force origin main</text>
-<rect x="179" y="32" width="7.5" height="14" fill="#d7dde8" opacity="0.85"/></g></g></g><g transform="translate(404 450)"><g class="dr" style="animation-duration:11.3s;animation-delay:-5.9s;animation-direction:reverse"><g class="drop" style="animation-delay:1.3s"><rect x="1" y="7" width="250" height="54" rx="12" fill="#000000" opacity="0.175"/>
+<rect x="239" y="32" width="7.5" height="14" fill="#d7dde8" opacity="0.85"/></g></g></g><g transform="translate(404 450)"><g class="dr" style="animation-duration:11.3s;animation-delay:-5.9s;animation-direction:reverse"><g class="drop" style="animation-delay:1.3s"><rect x="1" y="7" width="250" height="54" rx="12" fill="#000000" opacity="0.175"/>
 <rect x="0" y="3" width="252" height="54" rx="12" fill="#000000" opacity="0.25"/>
 <rect width="252" height="54" rx="12" fill="#15171d" fill-opacity="0.94" stroke="#2c3039"/>
 <path d="M12 0.5H240" stroke="#ffffff" stroke-opacity="0.06"/>

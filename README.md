@@ -6,7 +6,7 @@
 </picture>
 
 <br />
-<br \>
+<br />
 
 <a href="https://www.linkedin.com/in/jed-padro-ba9563299/"><img src="./assets/link-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
 <a href="https://jeedp.github.io/portfolio/"><img src="./assets/link-portfolio.svg" height="40" alt="Portfolio" /></a>&nbsp;
